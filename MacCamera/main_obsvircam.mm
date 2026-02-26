@@ -10,7 +10,7 @@
 #include <memory>
 #include <zmq.hpp>
 #include "VirtualCamera.h"
-#include "../../Utils/StopWatch.h"
+#include "../Utils/StopWatch.h"
 
 using namespace std;
 using namespace cv;
